@@ -1142,8 +1142,8 @@ github.com/tommy-muehle/go-mnd/v2 v2.5.1 h1:NowYhSdyE/1zwK9QCLeRb6USWdoif80Ie+v+
 github.com/tommy-muehle/go-mnd/v2 v2.5.1/go.mod h1:WsUAkMJMYww6l/ufffCD3m+P7LEvr8TnZn9lwVDlgzw=
 github.com/tomnomnom/linkheader v0.0.0-20250811210735-e5fe3b51442e h1:tD38/4xg4nuQCASJ/JxcvCHNb46w0cdAaJfkzQOO1bA=
 github.com/tomnomnom/linkheader v0.0.0-20250811210735-e5fe3b51442e/go.mod h1:krvJ5AY/MjdPkTeRgMYbIDhbbbVvnPQPzsIsDJO8xrY=
-github.com/traefik/mocktail v0.6.0 h1:K1l3W7XHTb2xODlqj4xd6Cfqq2uH1w6g9AY4y2V0LIw=
-github.com/traefik/mocktail v0.6.0/go.mod h1:UM/hUZWvrlJjNCTTRK3jCIelb7OLROBc+55HhiBn4X0=
+github.com/traefik/mocktail v0.7.0 h1:M/pEQm7XDgeTbHN4G3BC0id5apaXN5LORkz0F90oXzE=
+github.com/traefik/mocktail v0.7.0/go.mod h1:phT06H+1f6z2X54PBgOwOR1xLNb3gS/bFwFcJGkvA44=
 github.com/transparency-dev/formats v0.1.1 h1:4bVHJc+KdBgpA1OJD1yjI+g0i5Z1graCppTMH8lWKJI=
 github.com/transparency-dev/formats v0.1.1/go.mod h1:qtZ8goRuJ8FTBG9c9+Bj0rn2rUG7eG/AUTkr+Aw3jFw=
 github.com/transparency-dev/merkle v0.0.2 h1:Q9nBoQcZcgPamMkGn7ghV8XiTZ/kRxn1yCG81+twTK4=
